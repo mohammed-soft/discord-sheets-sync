@@ -1,0 +1,12 @@
+{
+  "_instructions": "استبدل كل YOUR_*_ROLE_ID بمعرّف الرتبة الرقمي من Discord (Developer Mode -> Copy Role ID) واحفظ الملف باسم roles_config.json",
+  "admin_roles": {
+    "YOUR_HEAD_ROLE_ID": "Head of Department",
+    "YOUR_SUPERVISOR_ROLE_ID": "Supervisor",
+    "YOUR_MEMBER_ROLE_ID": "Team Member"
+  },
+  "status_roles": {
+    "YOUR_VACATION_ROLE_ID": "Vacations",
+    "YOUR_INACTIVE_ROLE_ID": "Unactive"
+  }
+}

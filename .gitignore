@@ -1,0 +1,20 @@
+# Secrets & Private Config (NEVER commit)
+.env
+.env.*
+!.env.example
+credentials.json
+roles_config.json
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Binaries
+.DS_Store
+Thumbs.db
+*.exe
+*.log
